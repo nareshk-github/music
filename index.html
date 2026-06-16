@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spotify Playlist Preview</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card hero">
+      <h1>Spotify Playlist Preview</h1>
+      <p>Paste a Spotify playlist URL to view tracks and export metadata as a ZIP.</p>
+
+       <div class="instructions">
+        <h2>Instructions</h2>
+        <ol>
+          <li>Go to Spotify and find a playlist you want to preview.</li>
+          <li>Copy the playlist URL (e.g., https://open.spotify.com/playlist/...)</li>
+          <li>Paste the URL into the input field below and click "Load Playlist".</li>
+          <li>View the tracks and download metadata as a ZIP file.</li>
+        </ol>
+      </div>
+
+
+      
+        
+          
+      <form method="POST" class="form">
+        <input
+          type="url"
+          name="playlist_url"
+          placeholder="https://open.spotify.com/playlist/..."
+          required
+        >
+        <button type="submit">Load Playlist</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
